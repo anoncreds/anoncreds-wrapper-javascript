@@ -13,7 +13,7 @@ catalog:
   '@types/node': ^22.20.5
   koffi: ^3.3.6
   react: 19.3.0
-  react-native: 0.88.0
+  react-native: 0.89.1
   rimraf: ^6.1.3
   # 0.23.2 generates the type declarations with TypeScript's classic API, which TypeScript 7 doesn't have
   tsdown: 0.23.1
@@ -39,6 +39,11 @@ minimumReleaseAgeExclude:
   - '@noxcturnal/noxcturnal-win32-arm64-msvc@0.1.9'
   - '@noxcturnal/noxcturnal-win32-x64-msvc@0.1.9'
   - noxcturnal@0.1.9
+  - '@expo/cli@59.0.5'
+  - '@expo/metro-config@59.0.5'
+  - expo-modules-autolinking@59.0.5
+  - expo-modules-core@59.0.5
+  - expo@59.0.5
 
 # Patches for React Native Harness 1.6.0, until a release fixes them. The example pins Harness to exactly 1.6.0:
 # harness/use-expo-sdk.mjs installs without the lockfile, and pnpm fails when a newer version leaves a patch unused
@@ -55,3 +60,19 @@ patchedDependencies:
   '@react-native-harness/bridge@1.6.0': patches/@react-native-harness__bridge@1.6.0.patch
   '@react-native-harness/bundler-metro@1.6.0': patches/@react-native-harness__bundler-metro@1.6.0.patch
   '@react-native-harness/cli@1.6.0': patches/@react-native-harness__cli@1.6.0.patch
+
+overrides:
+  metro: 0.88.2
+  metro-babel-transformer: 0.88.2
+  metro-cache: 0.88.2
+  metro-cache-key: 0.88.2
+  metro-config: 0.88.2
+  metro-core: 0.88.2
+  metro-file-map: 0.88.2
+  metro-minify-terser: 0.88.2
+  metro-resolver: 0.88.2
+  metro-runtime: 0.88.2
+  metro-source-map: 0.88.2
+  metro-symbolicate: 0.88.2
+  metro-transform-plugins: 0.88.2
+  metro-transform-worker: 0.88.2

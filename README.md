@@ -4,7 +4,7 @@ Wrapper for Nodejs and React Native around [Anoncreds RS](https://github.com/ano
 
 ## Requirements
 
-This library requires (and has been tested extensively with) Node.js version 18.x. Newer versions might also work, but they have not been tested.
+See [Version Compatibility](#version-compatibility) for the Node.js and React Native versions this library has been tested with.
 
 ## Installation
 
@@ -40,8 +40,13 @@ schema.handle.clear()
 
 ## Version Compatibility
 
-The JavaScript wrapper is versioned independently from the native bindings. The following table shows the compatibility between the different versions:
+The JavaScript wrapper is versioned independently from the native bindings. The following table shows the compatibility between the different versions. This library has been tested with specific Node.js and React Native versions. Newer or older versions might also work, but they have not been tested.
 
-| Anoncreds | JavaScript Wrapper |
-| --------- | ------------------ |
-| v0.2.x    | v0.3.x             |
+| JavaScript Wrapper | AnonCreds | React Native | Node.js    |
+| ------------------ | --------- | ------------ | ---------- |
+| v0.3.1             | v0.2.0    | 0.76         | 18, 20, 22 |
+| v0.3.2 - v0.3.3    | v0.2.2    | 0.76         | 18, 20, 22 |
+| v0.3.4             | v0.2.3    | 0.76         | 18, 20, 22 |
+| v0.4.0 - v0.4.1    | v0.2.3    | 0.76         | 20, 22, 24 |
+| v0.5.0 - v0.6.0    | v0.2.3    | 0.79 - 0.88  | 22, 24, 26 |
+| v0.6.1             | v0.2.3    | 0.79 - 0.89  | 22, 24, 26 |
