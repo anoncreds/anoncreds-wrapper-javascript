@@ -67,7 +67,8 @@ jobs:
 
   # Runs the tests in packages/anoncreds-shared/tests inside the example app with React Native Harness, on an emulator and
   # a simulator. The example app is built with each Expo SDK in the matrix, and with it a React Native version: 53 (React
-  # Native 0.79, the oldest SDK with React Native >= 0.77), 55 (0.83) and 58 (0.88, the version in the lockfile).
+  # Native 0.79, the oldest SDK with React Native >= 0.77), 55 (0.83), 58 (0.88, the version in the lockfile) and 59
+  # (0.89).
   test-react-native:
     if: github.event_name != 'pull_request_review' ||  github.event.pull_request.head.ref == 'changeset-release/main'
     runs-on: ${{ matrix.platform == 'ios' && 'macos-26' || 'ubuntu-24.04' }}
@@ -78,7 +79,7 @@ jobs:
       fail-fast: false
       matrix:
         platform: [android, ios]
-        expo-sdk: [53, 55, 58]
+        expo-sdk: [53, 55, 58, 59]
 
     steps:
       - name: Checkout Repo

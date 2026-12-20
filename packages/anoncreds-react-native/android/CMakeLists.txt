@@ -35,6 +35,10 @@ target_include_directories(
   "${NODE_MODULES_DIR}/react-native/ReactAndroid/src/main/jni/react/turbomodule"
 )
 
+# React Native's headers include Folly, which since React Native 0.89 needs its flags to compile
+include("${NODE_MODULES_DIR}/react-native/ReactAndroid/cmake-utils/folly-flags.cmake")
+target_compile_options(${PACKAGE_NAME} PRIVATE ${folly_FLAGS})
+
 find_library(
   ANONCREDS_LIB 
   anoncreds

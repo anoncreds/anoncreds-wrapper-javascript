@@ -2,11 +2,11 @@
 
 Wrapper for React Native around anoncreds
 
+See the [project README](https://github.com/anoncreds/anoncreds-wrapper-javascript#version-compatibility) for version compatibility between AnonCreds and this JavaScript wrapper.
+
 ## Requirements
 
-This module uses the new React Native Turbo Modules. These are faster than the
-previous Native Modules, and can be completely synchronous. A React Native
-version of `>= 0.66.0` is required for this package to work.
+This library requires and has been tested with React Native version `0.79.x` to `0.89.x`. Newer versions might also work, but they have not been tested.
 
 ## Installation
 
